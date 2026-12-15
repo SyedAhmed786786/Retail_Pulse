@@ -7,7 +7,7 @@ resources:
           notebook_task:
             notebook_path: ../src/01_generate_orders.py
             base_parameters:
-              batches: "6"
+              batches: "8"
 
         - task_key: run_pipeline
           depends_on:
