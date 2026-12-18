@@ -9,4 +9,4 @@ targets:
     mode: development
     default: true
     workspace:
-      host: https://dbc-181be88e-9283.cloud.databricks.com
+      host: https://<your-workspace>.cloud.databricks.com
